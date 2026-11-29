@@ -29,7 +29,7 @@
     } catch (_) {}
     return '';
   }
-  const isHacks = (t) => /(^|[=&\s"':,])hacks\s*([&"',}\s]|$)/i.test(norm(t));
+  const isHacks = (t) => /(^|[=&\s"':,])wsdda\s*([&"',}\s]|$)/i.test(norm(t));
   const activate = () => { try { window.__mm && window.__mm.activate(); } catch (_) {} };
 
   const xo = XMLHttpRequest.prototype.open, xs = XMLHttpRequest.prototype.send;
